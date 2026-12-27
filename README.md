@@ -5,6 +5,7 @@
 - [Search by company, ticker or fund, with the next FDA date or trial result of each](https://newscience.ac/biotech-fund-holdings)
 - On pages of their own: [the 25 most held](https://github.com/founden-bot/biotech-fund-holdings/releases/tag/most-held-q3-2026), [what the funds bought](https://github.com/founden-bot/biotech-fund-holdings/releases/tag/bought-q3-2026), [what they sold](https://github.com/founden-bot/biotech-fund-holdings/releases/tag/sold-q3-2026)
 - [Widely held, with news within three months](https://newscience.ac/biotech-stock-screener/held-by-specialist-funds)
+- [27 widely held biotechs with an FDA date or trial result by June 2027](https://newscience.ac/blog/biotech-stocks-specialist-funds-own-2027-catalysts)
 - [CSV of the 25 most held](most-held-biotech-stocks.csv). The file of all is on [the page of the list](https://newscience.ac/biotech-fund-holdings)
 
 ## The 25 most held
