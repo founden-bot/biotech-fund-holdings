@@ -126,3 +126,12 @@
 The next lists, for the end of the following quarter, are due 45 days after it. [Paste your own companies](https://newscience.ac/biotech-watchlist) to see what each has coming: talks, FDA dates, trial results. Free, no account. [Researcher Pro](https://newscience.ac/pricing) gives every list whole as a file and an email the same day an FDA or trial date moves: free for 21 days without a card, then $49 a month.
 
 From Form 13F, the list every large investment firm hands to the US markets regulator after each quarter, as of September 30, 2026. A firm can have bought or sold since, and it can bet against a share it holds: neither is on this list. Options, bonds and warrants are left out. Made by [NewScience](https://newscience.ac). A mistake? Open an issue here with the page that shows it, and we correct it the same day. Text and tables: CC BY 4.0. This is not investment advice.
+
+## JPM Healthcare Conference 2027 Peer Comparison & Trial Completion Shifts
+
+Compare 3 to 15 competing biotech companies, stock tickers, or AI-designed clinical drugs side by side on live ClinicalTrials.gov primary completion date shifts, sponsor historical on-time rates, upcoming 2027 FDA PDUFA dates, and JPM 2027 presentation slots:
+
+- **Interactive peer builder (Excel, CSV, PDF & live catalyst alerts):** [https://newscience.ac/diligence-brief](https://newscience.ac/diligence-brief)
+- **12 curated JPM 2027 sector peer slates (Big Pharma, FDA Catalysts, AI Drug Discovery, Obesity/GLP-1, Gene Editing, Oncology/ADCs, Immunology, Rare Disease, Neurology/CNS, Radiopharma, Mid-Cap Biotech, RNA/siRNA):** [GitHub Releases](https://github.com/founden-bot/jpm-healthcare-conference-2027/releases)
+- **Citable open dataset (CC BY 4.0, 358 NCT shifts & 82 biotech funds):** [Zenodo DOI 10.5281/zenodo.25732663](https://doi.org/10.5281/zenodo.25732663)
+- **Institutional Biotech Event Data Feed & AWS Marketplace:** [https://newscience.ac/biotech-event-data](https://newscience.ac/biotech-event-data) | [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)
