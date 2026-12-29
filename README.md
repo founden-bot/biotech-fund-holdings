@@ -2,6 +2,7 @@
 
 **446 listed drug companies were held by at least one of 82 investment firms that put most of their money in drug makers, on September 30, 2026. 165 were held by ten or more, Abivax by 33.** Read from each firm's own Form 13F at the SEC, whole, and set against June.
 
+- **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
 - [JPM 2027 talks by reported holding](https://github.com/founden-bot/jpm-healthcare-conference-2027/blob/main/coverage-2026-12-28.md#by-fund). Open a fund’s selection and see which companies speak at the same time.
 - [Search by company, ticker or fund, with the next FDA date or trial result of each](https://newscience.ac/biotech-fund-holdings)
 - On pages of their own: [the 25 most held](https://github.com/founden-bot/biotech-fund-holdings/releases/tag/most-held-q3-2026), [what the funds bought](https://github.com/founden-bot/biotech-fund-holdings/releases/tag/bought-q3-2026), [what they sold](https://github.com/founden-bot/biotech-fund-holdings/releases/tag/sold-q3-2026)
