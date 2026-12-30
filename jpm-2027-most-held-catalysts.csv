@@ -1,0 +1,33 @@
+ticker,company,specialist_funds_holding,total_13f_value_usd,top_3_specialist_funds,jpm_2027_day,jpm_2027_time_pt,pending_fda_decisions,expected_2027_readouts,cash_runway,newscience_jpm_briefing_url
+VERA,Vera Therapeutics,20,1013533567,Deep Track Capital; Avoro Capital; Deerfield,2027-01-12,09:00,1,0,,https://newscience.ac/jpm-healthcare-conference-2027/vera-therapeutics
+UTHR,United Therapeutics,19,2801462381,Avoro Capital; Deerfield; Vestal Point Capital,2027-01-11,15:00,2,0,,https://newscience.ac/jpm-healthcare-conference-2027/united-therapeutics
+DFTX,Definium Therapeutics,18,611315532,Avoro Capital; Octagon Capital; Deep Track Capital,2027-01-11,14:15,0,1,Into 2030,https://newscience.ac/jpm-healthcare-conference-2027/definium-therapeutics
+ADRX,ADARx Pharmaceuticals,17,1076775822,OrbiMed; SR One; Bain Capital Life Sciences,2027-01-12,13:30,0,4,Into 2030,https://newscience.ac/jpm-healthcare-conference-2027/adarx-pharmaceuticals
+MDGL,Madrigal Pharmaceuticals,16,2383546351,Baker Bros. Advisors; Avoro Capital; RTW Investments,2027-01-11,14:15,0,1,,https://newscience.ac/jpm-healthcare-conference-2027/madrigal-pharmaceuticals
+MBX,MBX Biosciences,16,1048818137,Frazier Life Sciences; Paradigm BioCapital; OrbiMed,2027-01-12,14:15,0,0,Into 2030 including proceeds from the share offering,https://newscience.ac/jpm-healthcare-conference-2027/mbx-biosciences
+CLYM,Climb Bio,15,245009112,RA Capital; Braidwell; Cormorant,2027-01-14,09:00,0,1,Into the second half of 2028,https://newscience.ac/jpm-healthcare-conference-2027/climb-bio
+SEPN,Septerna,14,587361686,RA Capital; Samsara BioCapital; Siren,2027-01-12,14:15,0,0,Into mid-2029,https://newscience.ac/jpm-healthcare-conference-2027/septerna
+PALI,Palisade Bio,14,84577029,Soleus Capital; Octagon Capital; Perceptive Advisors,2027-01-14,09:45,0,1,Through a trial result due in the first quarter of 2028,https://newscience.ac/jpm-healthcare-conference-2027/palisade-bio
+BIIB,Biogen,13,314507180,Bellevue Group; Palo Alto Investors; SilverArc Capital,2027-01-11,13:30,0,1,,https://newscience.ac/jpm-healthcare-conference-2027/biogen
+COAG,Hemab Therapeutics,12,748287727,RA Capital; Novo Holdings; Deep Track Capital,2027-01-14,09:45,0,0,Into 2029,https://newscience.ac/jpm-healthcare-conference-2027/hemab-therapeutics
+VSTM,Verastem Oncology,11,218969678,RTW Investments; Deep Track Capital; MPM BioImpact,2027-01-14,09:00,1,4,Into the first half of 2028,https://newscience.ac/jpm-healthcare-conference-2027/verastem-oncology
+IRD,Opus Genetics,11,121612815,Perceptive Advisors; Cormorant; Boxer Capital,2027-01-13,15:00,0,1,Into 2029,https://newscience.ac/jpm-healthcare-conference-2027/opus-genetics
+SABS,SAB BIO,11,93000737,Vivo Capital; Perceptive Advisors; RA Capital,2027-01-11,13:30,0,1,Through 2028,https://newscience.ac/jpm-healthcare-conference-2027/sab-bio
+DSGN,Design Therapeutics,10,215536457,SR One; Baker Bros. Advisors; Frazier Life Sciences,2027-01-11,13:30,0,1,,https://newscience.ac/jpm-healthcare-conference-2027/design-therapeutics
+FDMT,4D Molecular Therapeutics,10,195113057,RA Capital; Novo Holdings; BVF Partners,2027-01-13,14:15,0,2,Into the second half of 2028,https://newscience.ac/jpm-healthcare-conference-2027/4d-molecular-therapeutics
+EYPT,EyePoint,10,30991124,Cormorant; 5AM Ventures; OrbiMed,2027-01-13,11:15,0,2,Into the end of the third quarter of 2027,https://newscience.ac/jpm-healthcare-conference-2027/eyepoint
+REPL,Replimune,9,364554171,Baker Bros. Advisors; RTW Investments; Boxer Capital,2027-01-11,14:15,0,0,At least 12 months,https://newscience.ac/jpm-healthcare-conference-2027/replimune
+DNLI,Denali Therapeutics,9,237511261,Baker Bros. Advisors; ADAR1 Capital; Foresite Capital,2027-01-12,15:00,0,1,,https://newscience.ac/jpm-healthcare-conference-2027/denali-therapeutics
+GENB,Generate Biomedicines,8,1088825394,Flagship Pioneering; Braidwell; Deep Track Capital,2027-01-13,09:00,0,0,Into the first half of 2028,https://newscience.ac/jpm-healthcare-conference-2027/generate-biomedicines
+JAZZ,Jazz Pharmaceuticals,7,247948196,Sofinnova Investments; Tri Locum Partners; Saturn V Capital,2027-01-11,16:30,1,0,,https://newscience.ac/jpm-healthcare-conference-2027/jazz-pharmaceuticals
+KURA,Kura Oncology,7,94888619,BVF Partners; Prosight; Rhenman & Partners,2027-01-14,08:15,0,0,Beyond a trial result due in 2028,https://newscience.ac/jpm-healthcare-conference-2027/kura-oncology
+ARDX,Ardelyx,7,50771425,Tang Capital; Rock Springs Capital; ADAR1 Capital,2027-01-14,11:15,0,1,,https://newscience.ac/jpm-healthcare-conference-2027/ardelyx
+ACAD,Acadia Pharmaceuticals,6,1094050719,Baker Bros. Advisors; RTW Investments; Palo Alto Investors,2027-01-12,09:45,0,2,,https://newscience.ac/jpm-healthcare-conference-2027/acadia-pharmaceuticals
+VRTX,Vertex Pharmaceuticals,6,436073207,Bellevue Group; Tri Locum Partners; Rhenman & Partners,2027-01-11,08:15,1,4,,https://newscience.ac/jpm-healthcare-conference-2027/vertex-pharmaceuticals
+SNY,Sanofi,6,81024247,Vestal Point Capital; ADAR1 Capital; Sio Capital,2027-01-11,07:30,0,7,,https://newscience.ac/jpm-healthcare-conference-2027/sanofi
+REGN,Regeneron,5,271646437,Bellevue Group; Integral Health; Rhenman & Partners,2027-01-11,14:15,2,0,,https://newscience.ac/jpm-healthcare-conference-2027/regeneron
+SRPT,Sarepta Therapeutics,5,90954641,Casdin Capital; Frazier Life Sciences; Logos Capital,2027-01-11,08:15,2,0,,https://newscience.ac/jpm-healthcare-conference-2027/sarepta-therapeutics
+GILD,Gilead Sciences,4,348634657,Bellevue Group; Rhenman & Partners; Sectoral Asset Management,2027-01-11,11:15,4,0,,https://newscience.ac/jpm-healthcare-conference-2027/gilead-sciences
+CADL,Candel Therapeutics,2,69814515,Saturn V Capital; RTW Investments,2027-01-14,12:00,0,0,Into the second quarter of 2028,https://newscience.ac/jpm-healthcare-conference-2027/candel-therapeutics
+GSK,GSK,2,36663199,Sio Capital; Sphera Funds,2027-01-12,07:30,1,5,,https://newscience.ac/jpm-healthcare-conference-2027/gsk
+TAK,Takeda Pharmaceutical,1,10315567,PFM Health Sciences,2027-01-12,14:15,1,0,,https://newscience.ac/jpm-healthcare-conference-2027/takeda-pharmaceutical
