@@ -1,5 +1,11 @@
 # What 82 specialist biotech funds own: 13F holdings of Q3 2026
 
+## J.P. Morgan Healthcare Conference 2027 (Jan 11 to 14): Most-Held Catalyst Presenters
+
+Cross-reference of 32 confirmed JPM 2027 catalyst-heavy presenters (pending FDA PDUFA dates, expected 2027 Phase 2/3 readouts, or cash runway) held across 82 specialist biotech hedge funds (Form 13F as of Sept 30, 2026):
+- Table: [jpm-2027-most-held-catalysts.md](jpm-2027-most-held-catalysts.md) · CSV: [jpm-2027-most-held-catalysts.csv](jpm-2027-most-held-catalysts.csv)
+- Full JPM 2027 schedule & $149 team briefing book (PDF + Excel, updated daily through Jan 14): [newscience.ac/jpm-healthcare-conference-2027/briefing-book](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_13f#team)
+
 **446 listed drug companies were held by at least one of 82 investment firms that put most of their money in drug makers, on September 30, 2026. 165 were held by ten or more, Abivax by 33.** Read from each firm's own Form 13F at the SEC, whole, and set against June.
 
 - **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
