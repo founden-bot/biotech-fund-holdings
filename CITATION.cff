@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you cite this 82-fund SEC Form 13F biotech holdings and JPM 2027 catalyst cross-reference dataset, please cite it as below."
+title: "Specialist Biotech Hedge Fund Holdings (SEC Form 13F) Cross-Referenced With JPM 2027 Catalyst Presenters"
+version: "1.0.0"
+date-released: "2026-12-30"
+url: "https://newscience.ac/biotech-fund-holdings"
+repository-code: "https://github.com/founden-bot/biotech-fund-holdings"
+doi: "10.5281/zenodo.25789397"
+license: CC-BY-4.0
+authors:
+  - name: "NewScience (O-mega Enterprise, Inc.)"
