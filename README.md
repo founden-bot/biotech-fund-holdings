@@ -1,5 +1,7 @@
 # What 82 specialist biotech funds own: 13F holdings of Q3 2026
 
+> **Python SDK & CLI (`newscience`, zero dependencies):** Install via `pip install git+https://github.com/founden-bot/biotech-event-data.git` (or `pip install newscience`) to query FDA PDUFA dates, 2027 trial readouts, 82-fund 13F biotech holdings, JPM 2027 talks, and 44 live MCP tools directly from Python.
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/biotech-fund-holdings/blob/main/jpm_2027_13f_catalysts_explorer.ipynb)
 
 ## J.P. Morgan Healthcare Conference 2027 (Jan 11 to 14): Most-Held Catalyst Presenters
